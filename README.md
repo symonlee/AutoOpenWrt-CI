@@ -1,4 +1,4 @@
-在线集成自动编译 R1.660
+在线集成自动编译 R1.661
 
 ## [![Release](https://img.shields.io/github/release/KFERMercer/OpenWrt-CI?color=blue)](https://github.com/KFERMercer/OpenWrt-CI/releases)
 
